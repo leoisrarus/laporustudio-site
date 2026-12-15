@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LaporuStudio Internal Pin Manager (ABDUL HAFEEZ LLC)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.65; color: #1f2937; max-width: 780px; margin: 40px auto; padding: 0 20px; background: #f9fafb; }
+    .card { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 36px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    h1 { font-size: 1.75rem; color: #111827; margin-top: 0; }
+    h2 { font-size: 1.2rem; color: #111827; margin-top: 28px; border-bottom: 1px solid #e5e7eb; padding-bottom: 6px; }
+    p, li { font-size: 0.98rem; }
+    .meta { color: #6b7280; font-size: 0.9rem; margin-bottom: 24px; }
+    a { color: #b91c1c; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <strong>Application:</strong> LaporuStudio Internal Pin Manager<br />
+      <strong>Company:</strong> ABDUL HAFEEZ LLC (DBA LaporuStudio)<br />
+      <strong>Effective Date:</strong> December 15, 2026<br />
+      <strong>Contact:</strong> <a href="mailto:leoisrarus@gmail.com">leoisrarus@gmail.com</a>
+    </div>
+
+    <h2>1. Purpose &amp; Scope</h2>
+    <p>
+      <strong>LaporuStudio Internal Pin Manager</strong> is a private, single-merchant internal software tool
+      operated exclusively by <strong>ABDUL HAFEEZ LLC (LaporuStudio)</strong> to manage our own official
+      Pinterest Business account. The application is not offered to the public, does not onboard external
+      third-party users, and is used strictly to publish original digital product Pins linking to our official
+      Etsy storefront and to review our own Pin performance analytics via the official Pinterest API v5.
+    </p>
+
+    <h2>2. Data Accessed via the Pinterest API</h2>
+    <p>
+      Through standard Pinterest OAuth 2.0 authorization, the application accesses only the following data
+      belonging exclusively to LaporuStudio's own Pinterest Business account:
+    </p>
+    <ul>
+      <li>Basic business account profile metadata (<code>user_accounts:read</code>).</li>
+      <li>Our own Pinterest boards and board IDs (<code>boards:read</code>, <code>boards:write</code>).</li>
+      <li>Creation and read-only analytics of our own Pins (<code>pins:read</code>, <code>pins:write</code>).</li>
+    </ul>
+
+    <h2>3. Data Storage &amp; Security</h2>
+    <ul>
+      <li>We do <strong>not</strong> collect, store, sell, or share any personal data from third-party Pinterest users.</li>
+      <li>OAuth 2.0 access tokens and refresh tokens are stored locally in restricted-permission files (<code>chmod 600</code>) and encrypted secrets, never exposed in public repositories or client-side code.</li>
+      <li>The application never collects or stores Pinterest account passwords or browser session cookies.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Revocation</h2>
+    <p>
+      OAuth tokens are retained only for as long as the internal integration is active. Access can be revoked
+      immediately at any time from the Pinterest Business account's <em>Connected Apps</em> settings, which
+      invalidates all tokens and halts API access. Any locally cached analytics or Pin metadata are deleted
+      immediately upon revocation or request.
+    </p>
+
+    <h2>5. Compliance with Pinterest Developer Guidelines</h2>
+    <p>
+      LaporuStudio Internal Pin Manager adheres strictly to Pinterest's Developer Guidelines, API Terms of Service,
+      and Community Guidelines. All published Pins feature original, high-resolution vertical graphics created by
+      LaporuStudio for our own digital products, with accurate descriptions and direct destination links.
+    </p>
+
+    <h2>6. Contact Information</h2>
+    <p>
+      For any privacy questions, data deletion requests, or compliance inquiries regarding LaporuStudio Internal
+      Pin Manager, please contact ABDUL HAFEEZ LLC at
+      <a href="mailto:leoisrarus@gmail.com">leoisrarus@gmail.com</a>.
+    </p>
+  </div>
+</body>
+</html>
